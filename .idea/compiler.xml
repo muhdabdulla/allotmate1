@@ -10,7 +10,6 @@
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
-      <module name="allotmate" target="11" />
       <module name="allotmate1" target="11" />
     </bytecodeTargetLevel>
   </component>

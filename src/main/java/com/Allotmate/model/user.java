@@ -1,25 +1,19 @@
 package com.Allotmate.model;
 
-/**
- * A simple data class to hold information about a student user.
- */
 public class User {
-    private final int id;
     private final String username;
     private final String password;
+    private final String fullName;
     private final int rank;
 
-    public User(int id, String username, String password, int rank) {
-        this.id = id;
+    public User(String username, String password, String fullName, int rank) {
         this.username = username;
         this.password = password;
+        this.fullName = fullName;
         this.rank = rank;
     }
 
-    public int getId() {
-        return id;
-    }
-
+    // --- Getters ---
     public String getUsername() {
         return username;
     }
@@ -28,8 +22,11 @@ public class User {
         return password;
     }
 
+    public String getFullName() {
+        return fullName;
+    }
+
     public int getRank() {
         return rank;
     }
 }
-

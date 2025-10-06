@@ -1,23 +1,30 @@
 package com.Allotmate.model;
 
+
 /**
- * A simple data class to hold information about an engineering branch.
+ * Represents a specific branch within a college.
+ * Overrides toString() to display the branch name in a ComboBox.
  */
 public class Branch {
-    private final int id;
+    private final String id;
+    private final String collegeId;
     private final String name;
     private final int cutoffRank;
-    private final int collegeId; // To link this branch to a College
 
-    public Branch(int id, String name, int cutoffRank, int collegeId) {
+    public Branch(String id, String collegeId, String name, int cutoffRank) {
         this.id = id;
+        this.collegeId = collegeId;
         this.name = name;
         this.cutoffRank = cutoffRank;
-        this.collegeId = collegeId;
     }
 
-    public int getId() {
+    // --- Getters ---
+    public String getId() {
         return id;
+    }
+
+    public String getCollegeId() {
+        return collegeId;
     }
 
     public String getName() {
@@ -28,14 +35,12 @@ public class Branch {
         return cutoffRank;
     }
 
-    public int getCollegeId() {
-        return collegeId;
-    }
-
-    // This is important for displaying the branch name in the ComboBox.
+    /**
+     * This is crucial for displaying the branch name in the JavaFX ComboBox.
+     * @return The name of the branch.
+     */
     @Override
     public String toString() {
         return name;
     }
 }
-

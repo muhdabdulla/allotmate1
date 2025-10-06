@@ -5,33 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1654ea15-5f91-4ed8-b5a8-8554617a9577" name="Changes" comment="Added csv,user,college,branch">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/logincontroller.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/studentDashboardcontroller.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/branch.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/logincontroller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/logincontroller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/studentDashboardcontroller.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/controller/studentDashboardcontroller.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/branch.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/branch.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/college.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/college.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/datamanager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/datamanager.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/predictionEngine.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/predictionEngine.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/user.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/Allotmate/model/user.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/colleges.csv" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/colleges.csv" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/Main.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/controller/logincontroller.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/controller/studentDashboardcontroller.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/model/branch.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/model/college.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/model/datamanager.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/model/predictionEngine.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/model/user.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/view/loginpage.fxml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/com/allotmate/view/studentDashboard.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/allotmate/view/loginpage.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/allotmate/view/loginpage.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/com/allotmate/view/studentDashboard.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/com/allotmate/view/studentDashboard.fxml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -74,19 +61,21 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.Main.executor": "Debug",
+    "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "Rebasing main",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/ADMIN/OneDrive/Desktop/Allotmate1",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/ADMIN/OneDrive/Documents/S3/javaProject/allotmate1/src/main/java/com/Allotmate/Main.java",
+    "settings.editor.selected.configurable": "preferences.keymap",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -108,7 +97,18 @@
       <workItem from="1759671063589" duration="3429000" />
       <workItem from="1759755227561" duration="5674000" />
       <workItem from="1760089297672" duration="2325000" />
+      <workItem from="1760096712523" duration="9443000" />
+      <workItem from="1760108860609" duration="876000" />
     </task>
+    <task id="LOCAL-00001" summary="Added csv,user,college,branch">
+      <option name="closed" value="true" />
+      <created>1760096783738</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1760096783738</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -117,17 +117,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added csv,user,college,branch" />
     <option name="LAST_COMMIT_MESSAGE" value="Added csv,user,college,branch" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/main/java/com/Allotmate/model/User.java</url>
-          <line>13</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/allotmate1$Main.ic" NAME="Main Coverage Results" MODIFIED="1759756772340" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">

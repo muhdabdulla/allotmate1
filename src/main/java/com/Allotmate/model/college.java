@@ -1,18 +1,20 @@
 package com.Allotmate.model;
 
 /**
- * A simple data class to hold information about a college.
+ * Represents a college.
+ * Overrides toString() to display the college name nicely in a ComboBox.
  */
 public class College {
-    private final int id;
+    private final String id;
     private final String name;
 
-    public College(int id, String name) {
+    public College(String id, String name) {
         this.id = id;
         this.name = name;
     }
 
-    public int getId() {
+    // --- Getters ---
+    public String getId() {
         return id;
     }
 
@@ -20,10 +22,12 @@ public class College {
         return name;
     }
 
-    // This is important for displaying the college name in the ComboBox.
+    /**
+     * This is crucial for displaying the college name in the JavaFX ComboBox.
+     * @return The name of the college.
+     */
     @Override
     public String toString() {
         return name;
     }
 }
-
