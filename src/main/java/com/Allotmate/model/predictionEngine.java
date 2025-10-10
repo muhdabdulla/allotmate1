@@ -1,4 +1,4 @@
 package com.Allotmate.model;
 
-public class predictionEngine {
+public class PredictionEngine {
 }

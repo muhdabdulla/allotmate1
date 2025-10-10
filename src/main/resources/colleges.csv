@@ -1,0 +1,21 @@
+collegeId,collegeName,branchId,branchName,cutoffRank
+1,CET Trivandrum,101,CSE,980
+1,CET Trivandrum,102,ECE,1750
+1,CET Trivandrum,103,EEE,2400
+1,CET Trivandrum,104,MECH,2900
+2,TKM Kollam,201,CSE,3200
+2,TKM Kollam,202,ECE,4500
+2,TKM Kollam,203,EEE,5100
+2,TKM Kollam,204,MECH,4800
+3,GEC Thrissur,301,CSE,2800
+3,GEC Thrissur,302,ECE,3900
+3,GEC Thrissur,303,EEE,4600
+3,GEC Thrissur,304,MECH,5200
+4,Model Engineering College,401,CSE,1450
+4,Model Engineering College,402,ECE,2600
+4,Model Engineering College,403,EEE,3800
+5,MACE Kothamangalam,501,CSE,4100
+5,MACE Kothamangalam,502,ECE,5500
+5,MACE Kothamangalam,503,EEE,6200
+5,MACE Kothamangalam,504,MECH,6800
+```
