@@ -1,29 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns:fx="http://javafx.com/fxml"
-            fx:controller="StudentDashboardController"
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="CONTROLLER_NAME"
             prefHeight="400.0" prefWidth="600.0">
 
-    <children>
-        <Label text="AllotMate - Student Dashboard"
-               layoutX="160" layoutY="20"
-               style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
-
-        <TextField fx:id="rankField" layoutX="180" layoutY="70"
-                   promptText="Enter your rank" prefWidth="200"/>
-
-        <Button fx:id="predictButton" layoutX="400" layoutY="70"
-                text="Predict" onAction="#handlePredict"/>
-
-        <TableView fx:id="resultsTable" layoutX="80" layoutY="130" prefWidth="450" prefHeight="220">
-            <columns>
-                <TableColumn fx:id="collegeCol" text="College Name" prefWidth="200"/>
-                <TableColumn fx:id="branchCol" text="Branch" prefWidth="150"/>
-                <TableColumn fx:id="cutoffCol" text="Cutoff Rank" prefWidth="100"/>
-            </columns>
-        </TableView>
-    </children>
 </AnchorPane>

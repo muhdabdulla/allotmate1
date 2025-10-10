@@ -6,9 +6,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="allotmate" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="allotmate" target="11" />
       <module name="allotmate1" target="11" />
     </bytecodeTargetLevel>
   </component>
