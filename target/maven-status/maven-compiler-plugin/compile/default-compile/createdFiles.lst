@@ -1,0 +1,10 @@
+com\allotmate\model\DataManager.class
+com\allotmate\controller\LoginController.class
+com\allotmate\model\User.class
+com\allotmate\model\College.class
+com\allotmate\model\Result.class
+com\allotmate\controller\StudentDashboardController$1.class
+com\allotmate\model\PredictionEngine.class
+com\allotmate\controller\StudentDashboardController.class
+com\allotmate\model\Branch.class
+com\allotmate\Main.class
